@@ -1,0 +1,8 @@
+gradio>=4.39.0
+duckduckgo-search>=5
+trafilatura
+beautifulsoup4
+lxml
+requests
+SpeechRecognition
+gTTS

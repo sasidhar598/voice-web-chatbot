@@ -1,0 +1,9 @@
+streamlit
+ddgs
+trafilatura
+beautifulsoup4
+lxml
+pyspellchecker
+gTTS
+requests
+
